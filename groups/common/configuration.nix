@@ -18,5 +18,9 @@
   virtualisation.vmVariant = {
     fileSystems."/" = lib.mkForce { device = "/dev/vda"; fsType = "ext4"; };
     boot.loader.grub.devices = lib.mkForce [ "/dev/vda" ];
+    virtualisation.qemu.networkingOptions = [
+      "-netdev bridge,id=vmnet,br=virbr0"
+      "-device virtio-net-pci,netdev=vmnet"
+    ];
   };
 }
