@@ -17,6 +17,6 @@
   };
   virtualisation.vmVariant = {
     fileSystems."/" = lib.mkForce { device = "/dev/vda"; fsType = "ext4"; };
-    boot.loader.grub.devices = lib.mkForce [ ];
+    boot.loader.grub.devices = lib.mkForce [ "/dev/vda" ];
   };
 }
