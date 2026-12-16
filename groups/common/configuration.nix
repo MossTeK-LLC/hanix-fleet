@@ -1,4 +1,4 @@
-{ ... }:
+{ lib, ... }:
 {
   system.stateVersion = "24.11";
   networking.useDHCP = false;
@@ -14,5 +14,9 @@
     isSystemUser = true;
     group = "hanix-controller";
     shell = "/run/current-system/sw/bin/nologin";
+  };
+  virtualisation.vmVariant = {
+    fileSystems."/" = lib.mkForce { device = "/dev/vda"; fsType = "ext4"; };
+    boot.loader.grub.devices = lib.mkForce [ ];
   };
 }
