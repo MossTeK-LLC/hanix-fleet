@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-24.11";
-    hanix.url = "github:MossTeK-LLC/hanix/be2abe2";
+    hanix.url = "github:MossTeK-LLC/hanix/7848a8c";
     registry.url = "github:MossTeK-LLC/hanix-registry/4aed50ad17a30b269b4cb368931ba1884ea8fbe9";
     sops-nix.url = "github:Mic92/sops-nix";
   };
