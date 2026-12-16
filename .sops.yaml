@@ -1,0 +1,4 @@
+creation_rules:
+  - path_regex: secrets/.*\.yaml$
+    age: >-
+      REPLACE_WITH_THE_FLEET_AGE_RECIPIENT_DURING_HYDRATION
